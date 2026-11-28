@@ -24,3 +24,7 @@ vite.config.ts.timestamp-*
 
 .vscode
 pnpm-lock.yaml
+
+# Wasm libraries from cheerpj-wasm-libs
+/static/lwjgl/libraries/liblwjgl.so
+/static/lwjgl/libraries/libgl4es.so

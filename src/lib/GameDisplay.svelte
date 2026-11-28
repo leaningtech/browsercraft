@@ -24,7 +24,7 @@
 		await cheerpjInit({
 			version: 8,
 			javaProperties: ['java.library.path=/app/lwjgl/libraries/'],
-			libraries: { 'libGL.so.1': '/app/lwjgl/libraries/gl4es.wasm' },
+			libraries: { 'libGL.so.1': '/app/lwjgl/libraries/libgl4es.so' },
 			enableX11: true,
 			preloadResources: {
 				'/lt/8/jre/lib/rt.jar': [

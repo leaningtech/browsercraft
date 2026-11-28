@@ -25,7 +25,15 @@ git clone git@github.com:leaningtech/browsercraft.git
 Install the dependencies:
 
 ```
+cd browsercraft
 npm install
+```
+
+Get the Wasm libraries (LWJGL and gl4es) from [cheerpj-wasm-libs](https://github.com/leaningtech/cheerpj-wasm-libs):
+
+```
+git clone --depth 1 --branch cheerpj-5.0 https://github.com/leaningtech/cheerpj-wasm-libs.git ../cheerpj-wasm-libs
+cp ../cheerpj-wasm-libs/lwjgl2/liblwjgl.so ../cheerpj-wasm-libs/gl4es/libgl4es.so static/lwjgl/libraries/
 ```
 
 Run in development mode:

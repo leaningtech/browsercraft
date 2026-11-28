@@ -24,6 +24,11 @@ jobs:
           command: |
             git clone --branch $CIRCLE_BRANCH --single-branch git@github.com:leaningtech/browsercraft.git browsercraft
       - run:
+          name: Get the Wasm libraries
+          command: |
+            git clone --depth 1 --branch cheerpj-5.0 https://github.com/leaningtech/cheerpj-wasm-libs.git cheerpj-wasm-libs
+            cp cheerpj-wasm-libs/lwjgl2/liblwjgl.so cheerpj-wasm-libs/gl4es/libgl4es.so browsercraft/static/lwjgl/libraries/
+      - run:
           name: Build Browsercraft
           command: |
             cd browsercraft
