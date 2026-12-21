@@ -27,6 +27,7 @@ jobs:
           name: Get the Wasm libraries
           command: |
             git clone --depth 1 --branch cheerpj-5.1 https://github.com/leaningtech/cheerpj-wasm-libs.git cheerpj-wasm-libs
+            mkdir -p browsercraft/static/lwjgl/libraries
             cp cheerpj-wasm-libs/lwjgl2/liblwjgl.so cheerpj-wasm-libs/gl4es/libgl4es.so browsercraft/static/lwjgl/libraries/
       - run:
           name: Build Browsercraft

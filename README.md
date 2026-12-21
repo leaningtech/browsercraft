@@ -33,6 +33,7 @@ Get the Wasm libraries (LWJGL and gl4es) from [cheerpj-wasm-libs](https://github
 
 ```
 git clone --depth 1 --branch cheerpj-5.1 https://github.com/leaningtech/cheerpj-wasm-libs.git ../cheerpj-wasm-libs
+mkdir -p static/lwjgl/libraries
 cp ../cheerpj-wasm-libs/lwjgl2/liblwjgl.so ../cheerpj-wasm-libs/gl4es/libgl4es.so static/lwjgl/libraries/
 ```
 
